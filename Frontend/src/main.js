@@ -2,6 +2,8 @@ import { renderHomeView } from "./views/homeView.js";
 import { renderFeedView } from "./views/feedView.js";
 import { renderStoresView } from "./views/storesView.js";
 import { renderProductsView } from "./views/productsView.js";
+import { renderProfileView } from "./views/profileView.js";
+import { renderNotificationsView } from "./views/notificationsView.js";
 
 const root = document.getElementById("app-root");
 const navButtons = document.querySelectorAll(".nav-btn");
@@ -11,6 +13,8 @@ const routes = {
   feed: renderFeedView,
   stores: renderStoresView,
   products: renderProductsView,
+  profile: renderProfileView,
+  notifications: renderNotificationsView,
 };
 
 function setActiveButton(view) {
